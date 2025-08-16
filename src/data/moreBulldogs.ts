@@ -3,7 +3,7 @@ import { PuppyType } from './bulldogs';
 export const moreBulldogs: PuppyType[] = [
   // Additional Bulldogs (11-20)
   {
-    id: '11',
+    id: '27',
     name: 'Milo',
     age: '9 weeks',
     gender: 'Male',
@@ -25,7 +25,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '6 puppies (3 males, 3 females)'
   },
   {
-    id: '12',
+    id: '28',
     name: 'Lily',
     age: '10 weeks',
     gender: 'Female',
@@ -47,7 +47,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '5 puppies (2 males, 3 females)'
   },
   {
-    id: '13',
+    id: '29',
     name: 'Oscar',
     age: '11 weeks',
     gender: 'Male',
@@ -69,7 +69,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '7 puppies (4 males, 3 females)'
   },
   {
-    id: '14',
+    id: '30',
     name: 'Sophie',
     age: '8 weeks',
     gender: 'Female',
@@ -91,7 +91,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '6 puppies (3 males, 3 females)'
   },
   {
-    id: '15',
+    id: '31',
     name: 'Leo',
     age: '10 weeks',
     gender: 'Male',
@@ -113,7 +113,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '5 puppies (3 males, 2 females)'
   },
   {
-    id: '16',
+    id: '32',
     name: 'Chloe',
     age: '9 weeks',
     gender: 'Female',
@@ -135,7 +135,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '6 puppies (3 males, 3 females)'
   },
   {
-    id: '17',
+    id: '33',
     name: 'Maximus',
     age: '11 weeks',
     gender: 'Male',
@@ -157,7 +157,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '7 puppies (4 males, 3 females)'
   },
   {
-    id: '18',
+    id: '34',
     name: 'Bella Rose',
     age: '8 weeks',
     gender: 'Female',
@@ -179,7 +179,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '6 puppies (3 males, 3 females)'
   },
   {
-    id: '19',
+    id: '35',
     name: 'Rocky II',
     age: '10 weeks',
     gender: 'Male',
@@ -201,7 +201,7 @@ export const moreBulldogs: PuppyType[] = [
     litterSize: '5 puppies (3 males, 2 females)'
   },
   {
-    id: '20',
+    id: '36',
     name: 'Daisy Mae',
     age: '9 weeks',
     gender: 'Female',
