@@ -36,6 +36,12 @@ const App = () => (
           <Route path="/puppy/:id" element={<PuppyProfile />} />
           <Route path="/payment-confirmation" element={<PaymentConfirmation />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/adoption-process" element={<AdoptionProcess />} />
+          <Route path="/health-guarantee" element={<HealthGuarantee />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/faq" element={<FAQ />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
