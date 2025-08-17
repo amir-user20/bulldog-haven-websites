@@ -140,11 +140,11 @@ const Bulldogs = () => {
             We'll help you find your perfect bulldog companion.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="shadow-warm bg-gradient-warm hover:bg-gradient-warm/90">
-              Join Waiting List
+            <Button size="lg" className="shadow-warm bg-gradient-warm hover:bg-gradient-warm/90" asChild>
+              <a href="/contact">Join Waiting List</a>
             </Button>
-            <Button variant="secondary" size="lg" className="shadow-gentle">
-              Contact Us
+            <Button variant="secondary" size="lg" className="shadow-gentle" asChild>
+              <a href="/contact">Contact Us</a>
             </Button>
           </div>
         </div>
