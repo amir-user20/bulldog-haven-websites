@@ -44,20 +44,20 @@ const Footer = () => {
             <h3 className="font-serif text-lg font-semibold">Quick Links</h3>
             <ul className="space-y-3">
               {[
-                'Available Bulldogs',
-                'Adoption Process',
-                'Breed Information',
-                'Health Guarantee',
-                'Testimonials',
-                'Gallery',
-                'Blog'
+                { name: 'Available Bulldogs', href: '/bulldogs' },
+                { name: 'Adoption Process', href: '/adoption-process' },
+                { name: 'Breed Information', href: '/breed-info' },
+                { name: 'Health Guarantee', href: '/health-guarantee' },
+                { name: 'Testimonials', href: '/testimonials' },
+                { name: 'Gallery', href: '/gallery' },
+                { name: 'Blog', href: '/blog' }
               ].map((link) => (
-                <li key={link}>
-                  <a 
-                    href="#" 
+                <li key={link.name}>
+                  <a
+                    href={link.href}
                     className="text-background/80 hover:text-background transition-colors"
                   >
-                    {link}
+                    {link.name}
                   </a>
                 </li>
               ))}
@@ -69,20 +69,20 @@ const Footer = () => {
             <h3 className="font-serif text-lg font-semibold">Support</h3>
             <ul className="space-y-3">
               {[
-                'Contact Us',
-                'FAQs',
-                'Puppy Care Guide',
-                'Training Resources',
-                'Health Records',
-                'Warranty Claims',
-                'Privacy Policy'
+                { name: 'Contact Us', href: '/contact' },
+                { name: 'FAQs', href: '/faq' },
+                { name: 'Puppy Care Guide', href: '/blog' },
+                { name: 'Training Resources', href: '/blog' },
+                { name: 'Health Records', href: '/contact' },
+                { name: 'Warranty Claims', href: '/health-guarantee' },
+                { name: 'Privacy Policy', href: '/privacy-policy' }
               ].map((link) => (
-                <li key={link}>
-                  <a 
-                    href="#" 
+                <li key={link.name}>
+                  <a
+                    href={link.href}
                     className="text-background/80 hover:text-background transition-colors"
                   >
-                    {link}
+                    {link.name}
                   </a>
                 </li>
               ))}
@@ -133,13 +133,13 @@ const Footer = () => {
               © {currentYear} BullDog Daily. All rights reserved.
             </div>
             <div className="flex space-x-6 text-sm">
-              <a href="#" className="text-background/80 hover:text-background transition-colors">
+              <a href="/contact" className="text-background/80 hover:text-background transition-colors">
                 Terms of Service
               </a>
-              <a href="#" className="text-background/80 hover:text-background transition-colors">
+              <a href="/privacy-policy" className="text-background/80 hover:text-background transition-colors">
                 Privacy Policy
               </a>
-              <a href="#" className="text-background/80 hover:text-background transition-colors">
+              <a href="/privacy-policy" className="text-background/80 hover:text-background transition-colors">
                 Cookie Policy
               </a>
             </div>
