@@ -371,11 +371,11 @@ const BreedInfo = () => {
             or contact us with any questions.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="shadow-warm bg-gradient-warm hover:bg-gradient-warm/90">
-              View Available Bulldogs
+            <Button size="lg" className="shadow-warm bg-gradient-warm hover:bg-gradient-warm/90" asChild>
+              <a href="/bulldogs">View Available Bulldogs</a>
             </Button>
-            <Button variant="secondary" size="lg" className="shadow-gentle">
-              Contact Our Experts
+            <Button variant="secondary" size="lg" className="shadow-gentle" asChild>
+              <a href="/contact">Contact Our Experts</a>
             </Button>
           </div>
         </div>

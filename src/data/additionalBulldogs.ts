@@ -3,7 +3,7 @@ import { PuppyType } from './bulldogs';
 export const additionalBulldogs: PuppyType[] = [
   // Additional Bulldogs (5-40)
   {
-    id: '5',
+    id: '21',
     name: 'Rocky',
     age: '10 weeks',
     gender: 'Male',
@@ -25,7 +25,7 @@ export const additionalBulldogs: PuppyType[] = [
     litterSize: '5 puppies (3 males, 2 females)'
   },
   {
-    id: '6',
+    id: '22',
     name: 'Daisy',
     age: '9 weeks',
     gender: 'Female',
@@ -47,7 +47,7 @@ export const additionalBulldogs: PuppyType[] = [
     litterSize: '6 puppies (2 males, 4 females)'
   },
   {
-    id: '7',
+    id: '23',
     name: 'Tank',
     age: '11 weeks',
     gender: 'Male',
@@ -69,7 +69,7 @@ export const additionalBulldogs: PuppyType[] = [
     litterSize: '7 puppies (4 males, 3 females)'
   },
   {
-    id: '8',
+    id: '24',
     name: 'Lola',
     age: '8 weeks',
     gender: 'Female',
@@ -91,7 +91,7 @@ export const additionalBulldogs: PuppyType[] = [
     litterSize: '5 puppies (3 males, 2 females)'
   },
   {
-    id: '9',
+    id: '25',
     name: 'Zeus',
     age: '10 weeks',
     gender: 'Male',
@@ -113,7 +113,7 @@ export const additionalBulldogs: PuppyType[] = [
     litterSize: '6 puppies (3 males, 3 females)'
   },
   {
-    id: '10',
+    id: '26',
     name: 'Molly',
     age: '9 weeks',
     gender: 'Female',

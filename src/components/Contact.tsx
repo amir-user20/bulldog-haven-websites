@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Phone, Mail, MapPin, Clock, Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -6,6 +7,38 @@ import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 
 const Contact = () => {
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    subject: '',
+    message: '',
+    interested: false
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Handle form submission - for now just log the data
+    console.log('Form submitted:', formData);
+    alert('Thank you for your message! We\'ll get back to you soon.');
+    // Reset form
+    setFormData({
+      name: '',
+      email: '',
+      phone: '',
+      subject: '',
+      message: '',
+      interested: false
+    });
+  };
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const { name, value, type } = e.target;
+    setFormData(prev => ({
+      ...prev,
+      [name]: type === 'checkbox' ? (e.target as HTMLInputElement).checked : value
+    }));
+  };
   return (
     <section className="py-20 bg-background" id="contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -100,27 +133,35 @@ const Contact = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-8">
-                <form className="space-y-6">
-                  
+                <form onSubmit={handleSubmit} className="space-y-6">
+
                   {/* Name and Email */}
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <label className="text-sm font-medium text-foreground">
                         Full Name *
                       </label>
-                      <Input 
-                        placeholder="John Smith" 
+                      <Input
+                        name="name"
+                        value={formData.name}
+                        onChange={handleChange}
+                        placeholder="John Smith"
                         className="border-border/50 focus:border-primary"
+                        required
                       />
                     </div>
                     <div className="space-y-2">
                       <label className="text-sm font-medium text-foreground">
                         Email Address *
                       </label>
-                      <Input 
-                        type="email" 
-                        placeholder="john@example.com" 
+                      <Input
+                        type="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleChange}
+                        placeholder="john@example.com"
                         className="border-border/50 focus:border-primary"
+                        required
                       />
                     </div>
                   </div>
@@ -131,8 +172,11 @@ const Contact = () => {
                       <label className="text-sm font-medium text-foreground">
                         Phone Number
                       </label>
-                      <Input 
-                        placeholder="(555) 123-4567" 
+                      <Input
+                        name="phone"
+                        value={formData.phone}
+                        onChange={handleChange}
+                        placeholder="(555) 123-4567"
                         className="border-border/50 focus:border-primary"
                       />
                     </div>
@@ -140,8 +184,11 @@ const Contact = () => {
                       <label className="text-sm font-medium text-foreground">
                         Subject
                       </label>
-                      <Input 
-                        placeholder="Interested in a puppy" 
+                      <Input
+                        name="subject"
+                        value={formData.subject}
+                        onChange={handleChange}
+                        placeholder="Interested in a puppy"
                         className="border-border/50 focus:border-primary"
                       />
                     </div>
@@ -152,27 +199,37 @@ const Contact = () => {
                     <label className="text-sm font-medium text-foreground">
                       Message *
                     </label>
-                    <Textarea 
+                    <Textarea
+                      name="message"
+                      value={formData.message}
+                      onChange={handleChange}
                       placeholder="Tell us about what you're looking for in a bulldog companion..."
                       rows={5}
                       className="border-border/50 focus:border-primary"
+                      required
                     />
                   </div>
 
                   {/* Checkbox */}
                   <div className="flex items-start space-x-3">
-                    <Checkbox id="interested" className="mt-1" />
-                    <label 
-                      htmlFor="interested" 
+                    <Checkbox
+                      id="interested"
+                      name="interested"
+                      checked={formData.interested}
+                      onCheckedChange={(checked) => setFormData(prev => ({ ...prev, interested: !!checked }))}
+                      className="mt-1"
+                    />
+                    <label
+                      htmlFor="interested"
                       className="text-sm text-muted-foreground leading-relaxed"
                     >
-                      I'm interested in adopting a bulldog and would like to receive 
+                      I'm interested in adopting a bulldog and would like to receive
                       updates about available puppies and helpful information.
                     </label>
                   </div>
 
                   {/* Submit Button */}
-                  <Button size="lg" className="w-full shadow-warm bg-gradient-warm">
+                  <Button type="submit" size="lg" className="w-full shadow-warm bg-gradient-warm">
                     <Send className="h-5 w-5 mr-2" />
                     Send Message
                   </Button>
