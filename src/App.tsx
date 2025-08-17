@@ -11,6 +11,12 @@ import Bulldogs from "./pages/Bulldogs";
 import PuppyProfile from "./components/PuppyProfile";
 import { PaymentConfirmation } from "./pages/PaymentConfirmation";
 import Contact from "./pages/Contact";
+import AdoptionProcess from "./pages/AdoptionProcess";
+import HealthGuarantee from "./pages/HealthGuarantee";
+import Gallery from "./pages/Gallery";
+import Blog from "./pages/Blog";
+import FAQ from "./pages/FAQ";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
